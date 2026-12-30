@@ -2,7 +2,7 @@
 
 **Entry-Level Data Analyst | Python, SQL, Data Analytics & Machine Learning | Full-Stack Development**
 
-📍 India · 🌐 Open to remote roles · 📧 [jaivardhan6m@gmail.com](mailto:jaivardhan6m@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/meesala-jai-vardhan-sai)
+📍 Bengaluru, India · 🌐 Open to remote roles · ⚡ Immediate joiner · 📧 [jaivardhan6m@gmail.com](mailto:jaivardhan6m@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/meesala-jai-vardhan-sai)
 
 ---
 
@@ -52,15 +52,15 @@ Authentication & Sessions · CRUD Applications
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 
-Git · Docker · GitHub Actions (CI) · Automated Testing · CSV Import/Export
+Git · Docker · GitHub Actions (CI) · Automated Testing · CSV Import/Export · Basic Excel
 
 ## Featured projects
 
 | Project | What it is | Highlights |
 |---|---|---|
-| 📊 [**india-remote-jobs-analysis**](https://github.com/mjaivardhansai/india-remote-jobs-analysis) | End-to-end Python + SQL analysis of 2,400 remote job postings in India (clearly-labelled synthetic dataset) | Data-quality pipeline · salary percentiles · skill co-occurrence · OLS regression from scratch · 12 advanced SQL queries (CTEs, window functions) · interactive dashboard · 45 tests |
-| 🗂️ [**job-application-tracker**](https://github.com/mjaivardhansai/job-application-tracker) | Full-stack job-search app (Node.js, zero dependencies) | Secure multi-user auth · Kanban drag-and-drop board · follow-up reminders · CSV import/export · conversion-funnel analytics · 28 tests |
-| 💰 [**expense-tracker-analytics**](https://github.com/mjaivardhansai/expense-tracker-analytics) | Full-stack personal-finance app (Python + SQLite) | Secure multi-user auth · budgets with alerts · recurring expenses · monthly-trend & category analytics · CSV import/export · 17 tests |
+| 📊 [**india-remote-jobs-analysis**](https://github.com/mjaivardhansai/india-remote-jobs-analysis) | End-to-end Python + SQL analysis of 2,400 remote job postings in India (clearly-labelled synthetic dataset) | Data-quality pipeline · salary percentiles · skill co-occurrence · OLS regression from scratch · 12 advanced SQL queries (CTEs, window functions) · interactive dashboard · 45 tests · [v2.0.0 release](https://github.com/mjaivardhansai/india-remote-jobs-analysis/releases/tag/v2.0.0) |
+| 🗂️ [**job-application-tracker**](https://github.com/mjaivardhansai/job-application-tracker) | Full-stack job-search app (Node.js, zero dependencies) | Secure multi-user auth · Kanban drag-and-drop board · follow-up reminders · CSV import/export · conversion-funnel analytics · 28 tests · [v2.0.0 release](https://github.com/mjaivardhansai/job-application-tracker/releases/tag/v2.0.0) |
+| 💰 [**expense-tracker-analytics**](https://github.com/mjaivardhansai/expense-tracker-analytics) | Full-stack personal-finance app (Python + SQLite) | Secure multi-user auth · budgets with alerts · recurring expenses · monthly-trend & category analytics · CSV import/export · 17 tests · [v2.0.0 release](https://github.com/mjaivardhansai/expense-tracker-analytics/releases/tag/v2.0.0) |
 | 📉 [**customer-churn-prediction**](https://github.com/mjaivardhansai/customer-churn-prediction) | Customer churn prediction & retention analytics (Python, clearly-labelled synthetic data) | Data-quality pipeline · EDA · logistic regression from scratch (ROC-AUC 0.827) · risk segments · advanced SQL · interactive dashboard · 53 tests · [v1.0.0 release](https://github.com/mjaivardhansai/customer-churn-prediction/releases/tag/v1.0.0) |
 | 🛒 [**ecommerce-store-admin-dashboard**](https://github.com/mjaivardhansai/ecommerce-store-admin-dashboard) | ShopSphere — full-stack e-commerce store with admin dashboard (Python + SQLite) | Role-based auth · cart/checkout with coupons · atomic inventory · order lifecycle · revenue analytics · 31 tests · [v1.0.0 release](https://github.com/mjaivardhansai/ecommerce-store-admin-dashboard/releases/tag/v1.0.0) |
 
